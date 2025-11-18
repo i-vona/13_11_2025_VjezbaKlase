@@ -25,10 +25,6 @@ public class InventoryDemo {
         System.out.println("Product info before sorting:");
         for (Product product : products) {
             System.out.println(product.getProductInfo());
-        }
-
-        System.out.println("Description before sorting:");
-        for (Product product : products) {
             System.out.println(product.getDescription());
         }
 
@@ -38,12 +34,9 @@ public class InventoryDemo {
         System.out.println("Product info after sorting:");
         for (Product product : products) {
             System.out.println(product.getProductInfo());
-        }
-
-        System.out.println("Description after sorting:");
-        for (Product product : products) {
             System.out.println(product.getDescription());
         }
+
 
     }
 }

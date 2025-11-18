@@ -14,4 +14,9 @@ public abstract class Product implements Comparable<Product>{
     public String getProductInfo() {
         return "ID proizvoda: " + productID + ", Naziv: " + name + ", Cijena: " + price;
     }
+
+    @Override
+    public int compareTo(Product o) {
+        return Double.valueOf(price).compareTo(o.price);
+    }
 }

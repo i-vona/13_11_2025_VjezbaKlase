@@ -10,11 +10,6 @@ public class Book extends Product {
 
     @Override
     public String getDescription() {
-        return super.getProductInfo() + ", Autor: " + author + ", ISBN: " + isbn;
-    }
-
-    @Override
-    public int compareTo(Product o) {
-        return Double.valueOf(price).compareTo(o.price);
+        return getProductInfo() + ", Autor: " + author + ", ISBN: " + isbn;
     }
 }

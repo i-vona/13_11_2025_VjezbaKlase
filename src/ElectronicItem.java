@@ -8,11 +8,6 @@ public class ElectronicItem extends Product {
 
     @Override
     public String getDescription() {
-        return super.getProductInfo() + ", Trajanje jamstva: " + warrantyMonths;
-    }
-
-    @Override
-    public int compareTo(Product o) {
-        return Double.valueOf(price).compareTo(o.price);
+        return getProductInfo() + ", Trajanje jamstva: " + warrantyMonths;
     }
 }
